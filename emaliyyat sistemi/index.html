@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHELL LAB | Əməliyyat sistemləri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="logo" href="#">SHELL<span>LAB</span></a>
+    <div class="top-info">ƏMƏLİYYAT SİSTEMLƏRİ <span>2026</span></div>
+</header>
+
+<aside class="sidebar">
+    <div class="menu-title">TƏQDİMATIN MƏZMUNU</div>
+
+    <nav id="navigation">
+        <button class="nav-link active" data-slide="0">01. Titul səhifəsi</button>
+        <button class="nav-link" data-slide="1">02. Shell nədir?</button>
+        <button class="nav-link" data-slide="2">03. İş prinsipi</button>
+        <button class="nav-link" data-slide="3">04. Shell növləri</button>
+        <button class="nav-link" data-slide="4">05. Hazırlanma mərhələləri</button>
+        <button class="nav-link" data-slide="5">06. Python ilə Shell</button>
+        <button class="nav-link" data-slide="6">07. C dili ilə Shell</button>
+        <button class="nav-link" data-slide="7">08. Praktiki laboratoriya</button>
+        <button class="nav-link" data-slide="8">09. Nəticə</button>
+    </nav>
+
+    <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        SİSTEM HAZIRDIR
+    </div>
+</aside>
+
+<main class="main-content">
+
+    <!-- 1. TITUL SƏHİFƏSİ -->
+    <section class="slide active">
+        <div class="hero">
+            <div class="eyebrow">FƏNN: ƏMƏLİYYAT SİSTEMLƏRİ · 2026</div>
+
+            <div class="hero-kicker">TƏDRİS LAYİHƏSİ</div>
+
+            <h1>SHELL<br><span>LAB</span></h1>
+
+            <p class="hero-subtitle">
+                C və Python istifadə edərək sadə Shell proqramının
+                hazırlanması və genişləndirilməsi
+            </p>
+
+            <div class="hero-tags">
+                <span>PYTHON</span>
+                <span>C DİLİ</span>
+                <span>ƏMƏLİYYAT SİSTEMLƏRİ</span>
+            </div>
+
+            <div class="student-panel">
+                <div>
+                    <small>TƏLƏBƏ MƏLUMATLARI</small>
+                    <p><b>Murad İsmayılov</b></p>
+                    <p>İxtisas: İnformasiya təhlükəsizliyi</p>
+                    <p>Qrup: 691.25S · Kurs: II</p>
+                </div>
+
+                <div>
+                    <small>FƏNN VƏ MÜƏLLİM</small>
+                    <p><b>Əməliyyat sistemləri</b></p>
+                    <p>Müəllim: Qəmbərov Əmirxan</p>
+                    <p>2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. SHELL NƏDİR? -->
+    <section class="slide">
+        <div class="section-label">01 / GİRİŞ</div>
+
+        <h2>Shell nədir?</h2>
+
+        <p class="lead">
+            Shell istifadəçi ilə əməliyyat sisteminin nüvəsi
+            (Kernel) arasında əlaqə yaradan proqram təminatıdır.
+            İstifadəçi əmrləri Shell vasitəsilə sistemə ötürür.
+        </p>
+
+        <div class="info-grid">
+            <article class="info-card">
+                <div class="card-icon">⌨</div>
+                <h3>Əmrin qəbulu</h3>
+                <p>
+                    İstifadəçinin klaviatura vasitəsilə daxil etdiyi
+                    əmrləri qəbul edir.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-icon">⚙</div>
+                <h3>Əmrin emalı</h3>
+                <p>
+                    Daxil edilən əmri təhlil edir və uyğun
+                    əməliyyatı müəyyənləşdirir.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-icon">↗</div>
+                <h3>Nəticənin qaytarılması</h3>
+                <p>
+                    Əmrin icrasından sonra alınan nəticəni
+                    istifadəçiyə göstərir.
+                </p>
+            </article>
+        </div>
+
+        <div class="callout">
+            <b>Əsas fikir:</b>
+            Shell əməliyyat sisteminin imkanlarından istifadə etmək
+            üçün istifadəçiyə rahat interfeys təqdim edir.
+        </div>
+    </section>
+
+    <!-- 3. İŞ PRİNSİPİ -->
+    <section class="slide">
+        <div class="section-label">02 / İŞ PRİNSİPİ</div>
+
+        <h2>Shell necə işləyir?</h2>
+
+        <p class="lead">
+            İstifadəçi əmr daxil edir, Shell həmin əmri təhlil edir
+            və əməliyyat sisteminin nüvəsi vasitəsilə uyğun
+            əməliyyatın yerinə yetirilməsini təmin edir.
+        </p>
+
+        <div class="architecture">
+            <div class="architecture-box">
+                İSTİFADƏÇİ
+                <small>Əmri daxil edir</small>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="architecture-box highlight">
+                SHELL
+                <small>Əmri qəbul edir və təhlil edir</small>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="architecture-box">
+                KERNEL
+                <small>Sistem resurslarını idarə edir</small>
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="architecture-box">
+                TEXNİKİ TƏMİNAT
+                <small>Prosessor, yaddaş və qurğular</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SHELL NÖVLƏRİ -->
+    <section class="slide">
+        <div class="section-label">03 / SHELL NÖVLƏRİ</div>
+
+        <h2>Əsas Shell növləri</h2>
+
+        <p class="lead">
+            Müxtəlif əməliyyat sistemlərində fərqli əmr
+            interpretatorlarından istifadə olunur. Onların
+            imkanları və sintaksisi bir-birindən fərqlənə bilər.
+        </p>
+
+        <div class="info-grid">
+            <article class="info-card">
+                <h3>Bash</h3>
+                <p>
+                    Linux və Unix sistemlərində geniş istifadə olunan
+                    əmr interpretatorudur. Skriptlərin yazılması və
+                    sistem idarəetməsi üçün əlverişlidir.
+                </p>
+                <span class="tag">LINUX / UNIX</span>
+            </article>
+
+            <article class="info-card">
+                <h3>Zsh</h3>
+                <p>
+                    Avtomatik tamamlama, fərdiləşdirmə və əlavə
+                    interaktiv imkanlar təqdim edən Shell-dir.
+                </p>
+                <span class="tag">UNIX / macOS</span>
+            </article>
+
+            <article class="info-card">
+                <h3>PowerShell</h3>
+                <p>
+                    Windows mühitində sistemin idarə edilməsi və
+                    tapşırıqların avtomatlaşdırılması üçün istifadə olunur.
+                </p>
+                <span class="tag">WINDOWS</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- 5. HAZIRLANMA MƏRHƏLƏLƏRİ -->
+    <section class="slide">
+        <div class="section-label">04 / PROQRAMIN HAZIRLANMASI</div>
+
+        <h2>Hazırlanma mərhələləri</h2>
+
+        <p class="lead">
+            Sadə Shell proqramı yaratmaq üçün əmrlərin qəbulundan
+            nəticənin göstərilməsinə qədər ardıcıl mərhələlər
+            həyata keçirilir.
+        </p>
+
+        <div class="steps">
+            <div class="step">
+                <b>01</b>
+                <div>
+                    <h3>Əmrin qəbulu</h3>
+                    <p>İstifadəçidən mətn formasında əmr alınır.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <b>02</b>
+                <div>
+                    <h3>Əmrin təhlili</h3>
+                    <p>
+                        Əmr hissələrə ayrılır və hansı əməliyyatın
+                        tələb olunduğu müəyyən edilir.
+                    </p>
+                </div>
+            </div>
+
+            <div class="step">
+                <b>03</b>
+                <div>
+                    <h3>İcra</h3>
+                    <p>
+                        Əmrə uyğun funksiya və ya sistem əməliyyatı
+                        yerinə yetirilir.
+                    </p>
+                </div>
+            </div>
+
+            <div class="step">
+                <b>04</b>
+                <div>
+                    <h3>Nəticənin göstərilməsi</h3>
+                    <p>
+                        Əmrin nəticəsi və ya xəta barədə məlumat
+                        ekrana çıxarılır.
+                    </p>
+                </div>
+            </div>
+
+            <div class="step">
+                <b>05</b>
+                <div>
+                    <h3>Təkrar</h3>
+                    <p>
+                        Proqram növbəti əmri gözləyir və istifadəçi
+                        çıxış etməyənədək işləyir.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PYTHON -->
+    <section class="slide">
+        <div class="section-label">05 / PYTHON İLƏ HAZIRLANMA</div>
+
+        <h2>Python ilə Shell</h2>
+
+        <p class="lead">
+            Python-un sadə sintaksisi və daxili modulları vasitəsilə
+            istifadəçi əmrlərini qəbul edən və emal edən kiçik
+            Shell proqramı hazırlamaq mümkündür.
+        </p>
+
+        <div class="code-panel">
+            <div class="code-header">PYTHON · SHELL.PY</div>
+
+            <pre><code>while True:
+    command = input("shell> ").strip()
+
+    if command == "exit":
+        print("Proqramdan çıxılır...")
+        break
+
+    elif command == "help":
+        print("Əmrlər: help, pwd, ls, echo, exit")
+
+    elif command == "pwd":
+        import os
+        print(os.getcwd())
+
+    else:
+        print("Naməlum əmr:", command)</code></pre>
+        </div>
+
+        <p class="note">
+            Bu nümunə başlanğıc səviyyəli tədris Shell-idir.
+            Sonrakı mərhələdə ona yeni əmrlər və funksiyalar
+            əlavə edilə bilər.
+        </p>
+    </section>
+
+    <!-- 7. C DİLİ -->
+    <section class="slide">
+        <div class="section-label">06 / C DİLİ İLƏ HAZIRLANMA</div>
+
+        <h2>C dili ilə Shell</h2>
+
+        <p class="lead">
+            C dilində Shell yaratmaq üçün istifadəçidən mətn
+            qəbul edilir, daxil edilən əmr müqayisə olunur və
+            uyğun əməliyyat yerinə yetirilir.
+        </p>
+
+        <div class="code-panel">
+            <div class="code-header">C · SHELL.C</div>
+
+            <pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void) {
+    char command[100];
+
+    while (1) {
+        printf("shell> ");
+
+        if (fgets(command, sizeof(command), stdin) == NULL)
+            break;
+
+        command[strcspn(command, "\n")] = '\0';
+
+        if (strcmp(command, "exit") == 0) {
+            break;
+        } else if (strcmp(command, "help") == 0) {
+            printf("Əmrlər: help, exit\n");
+        } else {
+            printf("Naməlum əmr: %s\n", command);
+        }
+    }
+
+    return 0;
+}</code></pre>
+        </div>
+
+        <p class="note">
+            Bu, C dilində ilkin əmr dövrüdür. Proqramı işə salmaq
+            üçün C kompilyatoru, məsələn GCC tələb olunur.
+        </p>
+    </section>
+
+    <!-- 8. PRAKTİKİ LABORATORİYA -->
+    <section class="slide">
+        <div class="section-label">07 / PRAKTİKİ LABORATORİYA</div>
+
+        <h2>Əmrləri yoxlayaq</h2>
+
+        <p class="lead">
+            Aşağıdakı terminal tədris məqsədli veb-simulyasiyadır.
+            Əmrləri daxil edərək Shell-in əsas iş prinsipini
+            yoxlaya bilərsən.
+        </p>
+
+        <div class="terminal">
+            <div class="terminal-header">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+                <span class="terminal-name">SHELL-LAB · SİMULYASİYA</span>
+            </div>
+
+            <div class="terminal-output" id="terminalOutput">
+                <p>SHELL LAB-a xoş gəlmisiniz!</p>
+                <p>Kömək üçün <span>help</span> əmrini daxil edin.</p>
+            </div>
+
+            <form id="terminalForm">
+                <label>shell&gt;</label>
+                <input id="terminalInput"
+                       autocomplete="off"
+                       placeholder="Əmr daxil edin..."
+                       aria-label="Terminal əmri">
+            </form>
+        </div>
+
+        <p class="note">
+            Qeyd: Bu terminal brauzerdə JavaScript vasitəsilə
+            yaradılmış simulyasiyadır. Python və C proqramları
+            isə ayrıca VS Code terminalında işlədilir.
+        </p>
+    </section>
+
+    <!-- 9. NƏTİCƏ -->
+    <section class="slide">
+        <div class="section-label">08 / YEKUN</div>
+
+        <h2>Nəticə</h2>
+
+        <p class="lead">
+            Sadə Shell proqramının hazırlanması əməliyyat
+            sistemlərinin istifadəçi əmrlərini necə qəbul etdiyini
+            və emal etdiyini praktiki şəkildə anlamağa kömək edir.
+        </p>
+
+        <div class="info-grid">
+            <article class="info-card">
+                <h3>Python</h3>
+                <p>
+                    Sadə sintaksis və modullar vasitəsilə sürətli
+                    prototipləşdirmə imkanı yaradır.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <h3>C dili</h3>
+                <p>
+                    Yaddaş və sistem səviyyəli imkanlarla daha
+                    aşağı səviyyədə işləməyə şərait yaradır.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <h3>Praktiki nəticə</h3>
+                <p>
+                    Əmr qəbulu, təhlil, icra və nəticənin
+                    göstərilməsi mərhələləri öyrənilir.
+                </p>
+            </article>
+        </div>
+
+        <div class="thank-you">
+            DİQQƏTİNİZƏ<br>
+            <span>GÖRƏ TƏŞƏKKÜRLƏR!</span>
+        </div>
+    </section>
+
+    <footer class="controls">
+        <button id="prevBtn" type="button">← Əvvəlki</button>
+        <span id="slideCounter">01 / 09</span>
+        <button id="nextBtn" type="button">Növbəti →</button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

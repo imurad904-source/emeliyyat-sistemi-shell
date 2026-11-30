@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shell Laboratory</title>
+    <link rel="stylesheet" href="terminal.css">
+</head>
+<body>
+
+    <header>
+        <h1>Shell Laboratory</h1>
+        <p>Python və C Shell Simulator</p>
+    </header>
+
+    <main>
+        <div class="language-buttons">
+            <button class="active" onclick="selectShell('python', this)">Python Shell</button>
+            <button onclick="selectShell('c', this)">C Shell</button>
+        </div>
+
+        <section class="terminal">
+            <div class="terminal-header">
+                <span id="terminalTitle">Python Shell</span>
+                <span class="status">● Online</span>
+            </div>
+
+            <div id="output" class="output">
+                Python Shell-ə xoş gəlmisiniz!
+                Əmrləri görmək üçün help yazın.
+            </div>
+
+            <div class="command-line">
+                <span>shell&gt;</span>
+                <input id="commandInput" type="text"
+                    placeholder="Əmr daxil edin..."
+                    autocomplete="off">
+                <button onclick="runCommand()">İcra et</button>
+            </div>
+        </section>
+
+        <div class="info">
+            <h3>Mövcud əmrlər</h3>
+            <p>help | pwd | ls | echo | mkdir | cd | whoami | date | version | clear | exit</p>
+        </div>
+    </main>
+
+    <script src="terminal.js"></script>
+</body>
+</html>
