@@ -1,0 +1,636 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --bg: #080d14;
+    --panel: #101923;
+    --card: #131f2b;
+    --green: #36e69b;
+    --blue: #4c9fff;
+    --text: #edf4fa;
+    --muted: #91a1b2;
+    --border: #243343;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+/* ÜST PANEL */
+
+.topbar {
+    height: 65px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #080d14;
+    z-index: 10;
+}
+
+.logo {
+    color: var(--text);
+    text-decoration: none;
+    font-family: 'Space Mono', monospace;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.top-info {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.top-info span {
+    color: var(--green);
+    margin-left: 12px;
+}
+
+/* SOL MENYU */
+
+.sidebar {
+    position: fixed;
+    top: 65px;
+    left: 0;
+    bottom: 0;
+    width: 255px;
+    background: #0c141d;
+    border-right: 1px solid var(--border);
+    padding: 30px 17px;
+    display: flex;
+    flex-direction: column;
+    z-index: 5;
+}
+
+.menu-title,
+.section-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    color: var(--green);
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.nav-link {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--muted);
+    text-align: left;
+    padding: 13px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: .25s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--green);
+    background: #15251f;
+    border-color: #24553f;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--green);
+    margin-right: 7px;
+    box-shadow: 0 0 10px var(--green);
+}
+
+/* ƏSAS MƏZMUN */
+
+.main-content {
+    margin-left: 255px;
+    padding: 65px 45px 0;
+    min-height: 100vh;
+}
+
+.slide {
+    display: none;
+    min-height: calc(100vh - 145px);
+    padding: 65px 20px 30px;
+    animation: appear .4s ease;
+}
+
+.slide.active {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* İLK SƏHİFƏ */
+
+.hero {
+    max-width: 900px;
+    margin: 20px auto 35px;
+}
+
+.eyebrow,
+.hero-kicker {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    color: var(--green);
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-kicker {
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+.hero h1 {
+    font-size: clamp(62px, 9vw, 112px);
+    line-height: .98;
+    letter-spacing: -5px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero-subtitle {
+    color: var(--muted);
+    max-width: 650px;
+    line-height: 1.8;
+    font-size: 17px;
+    margin-top: 25px;
+}
+
+.hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.hero-tags span,
+.tag {
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 9px 13px;
+    color: var(--green);
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+}
+
+.student-panel {
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+    padding-top: 23px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.student-panel small {
+    color: var(--green);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.student-panel p {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.student-panel p b {
+    color: var(--text);
+}
+
+/* BAŞLIQLAR */
+
+h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 20px;
+}
+
+.lead {
+    color: var(--muted);
+    max-width: 760px;
+    line-height: 1.9;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+/* MƏLUMAT KARTLARI */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.info-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
+    transition: .25s;
+}
+
+.info-card:hover {
+    border-color: var(--green);
+    transform: translateY(-4px);
+}
+
+.info-card h3 {
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+.info-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.card-icon {
+    color: var(--green);
+    font-size: 28px;
+}
+
+.callout {
+    margin-top: 25px;
+    border-left: 3px solid var(--green);
+    background: #12231e;
+    padding: 18px 20px;
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+.callout b {
+    color: var(--green);
+}
+
+/* SHELL İŞ PRİNSİPİ */
+
+.architecture {
+    max-width: 470px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.architecture-box {
+    padding: 18px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 2px;
+}
+
+.architecture-box.highlight {
+    border-color: var(--green);
+    color: var(--green);
+    box-shadow: 0 0 20px #36e69b12;
+}
+
+.architecture-box small {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 8px;
+    letter-spacing: 0;
+}
+
+.arrow {
+    color: var(--green);
+    font-size: 22px;
+    padding: 7px;
+}
+
+/* MƏRHƏLƏLƏR */
+
+.steps {
+    display: grid;
+    gap: 12px;
+    max-width: 760px;
+}
+
+.step {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 17px;
+}
+
+.step b {
+    color: var(--green);
+    font-family: 'Space Mono', monospace;
+    font-size: 20px;
+}
+
+.step h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.step p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* KOD BLOKLARI */
+
+.code-panel {
+    background: #0b121a;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    overflow: hidden;
+    max-width: 850px;
+}
+
+.code-header {
+    padding: 15px 20px;
+    color: var(--green);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    border-bottom: 1px solid var(--border);
+}
+
+pre {
+    padding: 25px;
+    overflow-x: auto;
+    line-height: 1.8;
+    white-space: pre;
+}
+
+code {
+    color: #b6d8c9;
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+}
+
+.note {
+    margin-top: 17px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* TERMİNAL */
+
+.terminal {
+    background: #050a0f;
+    border: 1px solid #2c493d;
+    border-radius: 10px;
+    max-width: 850px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px #0005;
+}
+
+.terminal-header {
+    height: 42px;
+    background: #15202b;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    gap: 7px;
+}
+
+.terminal-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.red {
+    background: #ff605c;
+}
+
+.yellow {
+    background: #ffbd44;
+}
+
+.green {
+    background: var(--green);
+}
+
+.terminal-name {
+    margin-left: 12px;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.terminal-output {
+    height: 270px;
+    padding: 20px;
+    overflow-y: auto;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    line-height: 2;
+    color: #b5c6c0;
+}
+
+.terminal-output span {
+    color: var(--green);
+}
+
+.terminal-output .error {
+    color: #ff7777;
+}
+
+#terminalForm {
+    display: flex;
+    gap: 10px;
+    padding: 15px 20px;
+    border-top: 1px solid var(--border);
+    font-family: 'Space Mono', monospace;
+}
+
+#terminalForm label {
+    color: var(--green);
+}
+
+#terminalInput {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+/* SON SƏHİFƏ */
+
+.thank-you {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 800;
+    margin-top: 55px;
+    line-height: 1.2;
+}
+
+.thank-you span {
+    color: var(--green);
+}
+
+/* KEÇİD DÜYMƏLƏRİ */
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-top: 1px solid var(--border);
+}
+
+.controls button {
+    padding: 11px 20px;
+    background: #14231e;
+    border: 1px solid #28533e;
+    color: var(--green);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.controls button:hover {
+    background: var(--green);
+    color: #06120c;
+}
+
+.controls button:disabled {
+    opacity: .3;
+    cursor: not-allowed;
+}
+
+#slideCounter {
+    color: var(--muted);
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+}
+
+/* MOBİL UYĞUNLAŞMA */
+
+@media (max-width: 950px) {
+    .sidebar {
+        width: 205px;
+    }
+
+    .main-content {
+        margin-left: 205px;
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .topbar {
+        padding: 0 15px;
+    }
+
+    .top-info {
+        display: none;
+    }
+
+    .sidebar {
+        position: relative;
+        top: 65px;
+        width: 100%;
+        height: auto;
+        padding: 12px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .nav-link {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .menu-title,
+    .sidebar-footer {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 65px 15px 0;
+    }
+
+    .slide {
+        min-height: 650px;
+        padding: 45px 5px 25px;
+    }
+
+    .hero {
+        margin-top: 25px;
+    }
+
+    .hero h1 {
+        letter-spacing: -3px;
+    }
+
+    .student-panel {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}
